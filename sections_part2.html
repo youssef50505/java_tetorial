@@ -1,0 +1,230 @@
+            <!-- 10. Encapsulation -->
+            <section id="encapsulation" class="section">
+                <h2><span>🔒</span> OOP: Encapsulation (التغليف)</h2>
+                <div class="explanation">
+                    <p>الـ <span class="eng-term">Encapsulation</span> هو إخفاء بيانات الكائن الداخلية وحمايتها، وجعل الوصول إليها فقط عبر بوابات رسمية (Getters و Setters).</p>
+                </div>
+                <h3>Access Modifiers (مستويات الوصول)</h3>
+                <table>
+                    <thead><tr><th>Modifier</th><th>Class</th><th>Package</th><th>Subclass</th><th>World</th></tr></thead>
+                    <tbody>
+                        <tr><td><code>public</code></td><td>✅</td><td>✅</td><td>✅</td><td>✅</td></tr>
+                        <tr><td><code>protected</code></td><td>✅</td><td>✅</td><td>✅</td><td>❌</td></tr>
+                        <tr><td><code>default</code></td><td>✅</td><td>✅</td><td>❌</td><td>❌</td></tr>
+                        <tr><td><code>private</code></td><td>✅</td><td>❌</td><td>❌</td><td>❌</td></tr>
+                    </tbody>
+                </table>
+                <div class="code-block"><div class="code-header"><div class="code-header-dots"><div class="mac-btn mac-close"></div><div class="mac-btn mac-min"></div><div class="mac-btn mac-max"></div></div><button class="copy-btn">📋 Copy</button></div>
+<pre><code><span class="keyword">public class</span> BankAccount {
+    <span class="keyword">private double</span> balance;
+
+    <span class="keyword">public double</span> getBalance() { <span class="keyword">return</span> balance; }
+
+    <span class="keyword">public void</span> deposit(<span class="keyword">double</span> amount) {
+        <span class="keyword">if</span> (amount > 0) balance += amount;
+        <span class="keyword">else</span> System.out.println(<span class="string">"المبلغ غير صالح!"</span>);
+    }
+}</code></pre>
+                </div>
+            </section>
+
+            <!-- 11. Inheritance -->
+            <section id="inheritance" class="section">
+                <h2><span>🧬</span> OOP: Inheritance (الوراثة)</h2>
+                <div class="explanation">
+                    <p>الـ <span class="eng-term">Inheritance</span> تسمح بإنشاء كلاس فرعي يرث خصائص ودوال كلاس أب باستخدام <code>extends</code>.</p>
+                </div>
+                <div class="code-block"><div class="code-header"><div class="code-header-dots"><div class="mac-btn mac-close"></div><div class="mac-btn mac-min"></div><div class="mac-btn mac-max"></div></div><button class="copy-btn">📋 Copy</button></div>
+<pre><code><span class="keyword">public class</span> Animal {
+    String name;
+    <span class="keyword">public</span> Animal(String name) { <span class="keyword">this</span>.name = name; }
+    <span class="keyword">public void</span> eat() { System.out.println(name + <span class="string">" is eating..."</span>); }
+}
+
+<span class="keyword">public class</span> Dog <span class="keyword">extends</span> Animal {
+    <span class="keyword">public</span> Dog(String name) { <span class="keyword">super</span>(name); }
+    <span class="keyword">public void</span> bark() { System.out.println(name + <span class="string">" says: Woof!"</span>); }
+}
+
+Dog rex = <span class="keyword">new</span> Dog(<span class="string">"Rex"</span>);
+rex.eat();
+rex.bark();</code></pre>
+                    <div class="code-output">Rex is eating...<br>Rex says: Woof!</div>
+                </div>
+                <div class="quick-question"><strong>💡 ملحوظة:</strong> <code>super</code> تستدعي بنّاء أو دالة من الكلاس الأب. كل كلاس يرث من كلاس واحد فقط.</div>
+            </section>
+
+            <!-- 12. Polymorphism -->
+            <section id="polymorphism" class="section">
+                <h2><span>🎭</span> OOP: Polymorphism (تعدد الأشكال)</h2>
+                <div class="explanation">
+                    <p>الـ <span class="eng-term">Polymorphism</span> تعني قدرة الدالة على أخذ أكثر من شكل بناءً على الكائن الذي يناديها.</p>
+                </div>
+                <div class="code-block"><div class="code-header"><div class="code-header-dots"><div class="mac-btn mac-close"></div><div class="mac-btn mac-min"></div><div class="mac-btn mac-max"></div></div><button class="copy-btn">📋 Copy</button></div>
+<pre><code><span class="keyword">class</span> Shape {
+    <span class="keyword">public void</span> draw() { System.out.println(<span class="string">"Drawing a shape"</span>); }
+}
+<span class="keyword">class</span> Circle <span class="keyword">extends</span> Shape {
+    @Override
+    <span class="keyword">public void</span> draw() { System.out.println(<span class="string">"Drawing a circle"</span>); }
+}
+<span class="keyword">class</span> Square <span class="keyword">extends</span> Shape {
+    @Override
+    <span class="keyword">public void</span> draw() { System.out.println(<span class="string">"Drawing a square"</span>); }
+}
+
+Shape s1 = <span class="keyword">new</span> Circle();
+Shape s2 = <span class="keyword">new</span> Square();
+s1.draw();
+s2.draw();</code></pre>
+                    <div class="code-output">Drawing a circle<br>Drawing a square</div>
+                </div>
+                <div class="quiz-container">
+                    <h4>🧠 اختبر نفسك:</h4>
+                    <p>ما الفرق بين Overloading و Overriding؟</p>
+                    <button class="quiz-option" data-correct="false">لا فرق بينهما</button>
+                    <button class="quiz-option" data-correct="true">Overloading: نفس الاسم بمدخلات مختلفة. Overriding: إعادة تعريف دالة موروثة</button>
+                    <button class="quiz-option" data-correct="false">Overriding يكون في نفس الكلاس</button>
+                    <div class="quiz-feedback"></div>
+                </div>
+            </section>
+
+            <!-- 13. Abstraction -->
+            <section id="abstraction" class="section">
+                <h2><span>🎨</span> OOP: Abstraction (التجريد)</h2>
+                <div class="explanation">
+                    <p>الـ <span class="eng-term">Abstraction</span> هو إخفاء التفاصيل المعقدة وعرض الواجهة البسيطة فقط.</p>
+                </div>
+                <h3>Abstract Class vs Interface</h3>
+                <table>
+                    <thead><tr><th>الميزة</th><th>Abstract Class</th><th>Interface</th></tr></thead>
+                    <tbody>
+                        <tr><td>الكلمة المفتاحية</td><td><code>extends</code></td><td><code>implements</code></td></tr>
+                        <tr><td>دوال عادية؟</td><td>✅ نعم</td><td>❌ (فقط default بعد Java 8)</td></tr>
+                        <tr><td>وراثة متعددة؟</td><td>❌ كلاس واحد</td><td>✅ أكثر من interface</td></tr>
+                    </tbody>
+                </table>
+                <div class="code-block"><div class="code-header"><div class="code-header-dots"><div class="mac-btn mac-close"></div><div class="mac-btn mac-min"></div><div class="mac-btn mac-max"></div></div><button class="copy-btn">📋 Copy</button></div>
+<pre><code><span class="keyword">interface</span> Drawable {
+    <span class="keyword">void</span> draw();
+}
+
+<span class="keyword">class</span> Triangle <span class="keyword">implements</span> Drawable {
+    @Override
+    <span class="keyword">public void</span> draw() {
+        System.out.println(<span class="string">"Drawing triangle"</span>);
+    }
+}</code></pre>
+                </div>
+            </section>
+
+            <!-- 14. Exception Handling -->
+            <section id="exceptions" class="section">
+                <h2><span>🛡️</span> Exception Handling (معالجة الأخطاء)</h2>
+                <div class="explanation">
+                    <p>الـ <span class="eng-term">Exceptions</span> هي أخطاء توقف البرنامج فجأة. نستخدم <span class="eng-term">Try-Catch-Finally</span> لاصطيادها.</p>
+                </div>
+                <div class="code-block"><div class="code-header"><div class="code-header-dots"><div class="mac-btn mac-close"></div><div class="mac-btn mac-min"></div><div class="mac-btn mac-max"></div></div><button class="copy-btn">📋 Copy</button></div>
+<pre><code><span class="keyword">try</span> {
+    <span class="keyword">int</span> result = 10 / 0;
+} <span class="keyword">catch</span> (ArithmeticException e) {
+    System.out.println(<span class="string">"خطأ: "</span> + e.getMessage());
+} <span class="keyword">finally</span> {
+    System.out.println(<span class="string">"هذا الكود يُنفذ دائماً."</span>);
+}</code></pre>
+                    <div class="code-output">خطأ: / by zero<br>هذا الكود يُنفذ دائماً.</div>
+                </div>
+                <div class="exam-tip"><strong>⚠️ تنبيه:</strong> <code>finally</code> يُنفذ دائماً سواء حدث خطأ أم لا.</div>
+            </section>
+
+            <!-- 15. Collections -->
+            <section id="collections" class="section">
+                <h2><span>📦</span> Collections Framework (هياكل البيانات)</h2>
+                <div class="explanation">
+                    <p>الـ <span class="eng-term">Collections</span> بديل قوي ومَرن للمصفوفات.</p>
+                </div>
+                <table>
+                    <thead><tr><th>Type</th><th>Example</th><th>ترتيب؟</th><th>تكرار؟</th></tr></thead>
+                    <tbody>
+                        <tr><td>List</td><td><code>ArrayList</code></td><td>✅</td><td>✅</td></tr>
+                        <tr><td>Set</td><td><code>HashSet</code></td><td>❌</td><td>❌</td></tr>
+                        <tr><td>Map</td><td><code>HashMap</code></td><td>❌</td><td>Keys فريدة</td></tr>
+                    </tbody>
+                </table>
+                <div class="code-block"><div class="code-header"><div class="code-header-dots"><div class="mac-btn mac-close"></div><div class="mac-btn mac-min"></div><div class="mac-btn mac-max"></div></div><button class="copy-btn">📋 Copy</button></div>
+<pre><code>ArrayList&lt;String&gt; list = <span class="keyword">new</span> ArrayList&lt;&gt;();
+list.add(<span class="string">"Java"</span>);
+list.add(<span class="string">"Python"</span>);
+
+HashMap&lt;String, Integer&gt; scores = <span class="keyword">new</span> HashMap&lt;&gt;();
+scores.put(<span class="string">"Ahmed"</span>, 95);
+System.out.println(scores.get(<span class="string">"Ahmed"</span>));</code></pre>
+                    <div class="code-output">95</div>
+                </div>
+            </section>
+
+            <!-- 16. Generics -->
+            <section id="generics" class="section">
+                <h2><span>🔷</span> Generics (الأنواع العامة)</h2>
+                <div class="explanation">
+                    <p>الـ <span class="eng-term">Generics</span> تسمح بكتابة كود يعمل مع <strong>أي نوع بيانات</strong> بشكل آمن.</p>
+                </div>
+                <div class="code-block"><div class="code-header"><div class="code-header-dots"><div class="mac-btn mac-close"></div><div class="mac-btn mac-min"></div><div class="mac-btn mac-max"></div></div><button class="copy-btn">📋 Copy</button></div>
+<pre><code><span class="keyword">public class</span> Box&lt;T&gt; {
+    <span class="keyword">private</span> T item;
+    <span class="keyword">public void</span> setItem(T item) { <span class="keyword">this</span>.item = item; }
+    <span class="keyword">public</span> T getItem() { <span class="keyword">return</span> item; }
+}
+
+Box&lt;String&gt; nameBox = <span class="keyword">new</span> Box&lt;&gt;();
+nameBox.setItem(<span class="string">"Java"</span>);
+
+Box&lt;Integer&gt; numBox = <span class="keyword">new</span> Box&lt;&gt;();
+numBox.setItem(42);</code></pre>
+                </div>
+            </section>
+
+            <!-- 17. Multithreading -->
+            <section id="multithreading" class="section">
+                <h2><span>⚡</span> Multithreading (البرمجة المتزامنة)</h2>
+                <div class="explanation">
+                    <p>الـ <span class="eng-term">Multithreading</span> يسمح بتنفيذ <strong>عدة مهام في نفس الوقت</strong>.</p>
+                </div>
+                <div class="code-block"><div class="code-header"><div class="code-header-dots"><div class="mac-btn mac-close"></div><div class="mac-btn mac-min"></div><div class="mac-btn mac-max"></div></div><button class="copy-btn">📋 Copy</button></div>
+<pre><code><span class="keyword">class</span> MyTask <span class="keyword">implements</span> Runnable {
+    <span class="keyword">public void</span> run() {
+        System.out.println(Thread.currentThread().getName() + <span class="string">" running"</span>);
+    }
+}
+
+Thread t1 = <span class="keyword">new</span> Thread(<span class="keyword">new</span> MyTask(), <span class="string">"Thread-1"</span>);
+t1.start();</code></pre>
+                </div>
+                <div class="exam-tip"><strong>⚠️ تنبيه:</strong> استخدم <code>start()</code> وليس <code>run()</code>!</div>
+            </section>
+
+            <!-- 18. Streams API -->
+            <section id="streams" class="section">
+                <h2><span>🌊</span> Java Streams API (البرمجة الوظيفية)</h2>
+                <div class="explanation">
+                    <p>الـ <span class="eng-term">Streams API</span> (Java 8+) توفر طريقة حديثة وأنيقة للتعامل مع البيانات.</p>
+                </div>
+                <div class="code-block"><div class="code-header"><div class="code-header-dots"><div class="mac-btn mac-close"></div><div class="mac-btn mac-min"></div><div class="mac-btn mac-max"></div></div><button class="copy-btn">📋 Copy</button></div>
+<pre><code>List&lt;Integer&gt; numbers = Arrays.asList(1, 2, 3, 4, 5, 6);
+
+numbers.stream()
+       .filter(n -> n % 2 == 0)
+       .map(n -> n * 10)
+       .forEach(System.out::println);</code></pre>
+                    <div class="code-output">20<br>40<br>60</div>
+                </div>
+                <div class="quick-question"><strong>💡 ملحوظة:</strong> الـ <code>-></code> تسمى <span class="eng-term">Lambda Expression</span> وهي طريقة مختصرة لكتابة دالة مجهولة.</div>
+                <div class="quiz-container">
+                    <h4>🧠 اختبر نفسك:</h4>
+                    <p>ما الفرق بين filter و map في Streams؟</p>
+                    <button class="quiz-option" data-correct="false">كلاهما يُصفي البيانات</button>
+                    <button class="quiz-option" data-correct="true">filter يُصفي بشرط، map يُحوّل كل عنصر</button>
+                    <button class="quiz-option" data-correct="false">كلاهما يُعدل البيانات</button>
+                    <div class="quiz-feedback"></div>
+                </div>
+            </section>
