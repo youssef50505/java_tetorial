@@ -1417,8 +1417,11 @@ footer .footer-links a:hover {
 /* ===== KEYBOARD HINT ===== */
 .kbd-hint {
     position: fixed;
-    bottom: 20px;
-    right: 20px;
+    /* Top left, under the theme toggle: the bottom right corner belongs to the
+       sticky table of contents, and the chip used to sit on top of its last
+       entries. */
+    top: 84px;
+    left: 20px;
     background: var(--bg-glass);
     backdrop-filter: blur(15px);
     border: 1px solid var(--border-glass);
