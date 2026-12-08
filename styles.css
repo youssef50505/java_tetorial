@@ -1328,7 +1328,8 @@ footer .footer-links a:hover {
     /* Inline code and eng terms */
     .eng-term {
         font-size: 0.82em;
-        word-break: break-all;
+        word-break: normal;
+    overflow-wrap: anywhere;
     }
 
     code:not([class]) {
