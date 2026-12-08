@@ -123,10 +123,10 @@ document.querySelectorAll('.copy-btn').forEach(btn => {
         const code = codeBlock.querySelector('pre code').textContent;
         navigator.clipboard.writeText(code).then(() => {
             btn.classList.add('copied');
-            btn.innerHTML = '✓ Copied';
+            btn.textContent = 'Copied';
             setTimeout(() => {
                 btn.classList.remove('copied');
-                btn.innerHTML = '📋 Copy';
+                btn.textContent = 'Copy';
             }, 2000);
         });
     });
@@ -206,7 +206,7 @@ document.querySelectorAll('.quiz-option').forEach(btn => {
         if (!isCorrect) this.classList.add('wrong');
 
         feedback.classList.add('show', isCorrect ? 'correct-fb' : 'wrong-fb');
-        feedback.textContent = isCorrect ? '✅ إجابة صحيحة! أحسنت!' : '❌ إجابة خاطئة. حاول مراجعة الشرح أعلاه.';
+        feedback.textContent = isCorrect ? 'إجابة صحيحة. أحسنت.' : 'إجابة خاطئة. راجع الشرح أعلاه.';
     });
 });
 

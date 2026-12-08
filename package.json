@@ -1,0 +1,20 @@
+{
+  "name": "java-comprehensive-guide",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Arabic-first Java reference guide: 18 chapters, quizzes, dark/light themes, built as a static site.",
+  "author": "Youssef Hassan",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "build": "node build.mjs",
+    "start": "node server.mjs",
+    "serve": "npm run build && node server.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  },
+  "license": "MIT"
+}

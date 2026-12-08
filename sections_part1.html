@@ -1,6 +1,6 @@
 <!-- 1. Introduction -->
 <section id="intro" class="section">
-    <h2><span>1️⃣</span> Introduction & Setup (مقدمة وإعداد البيئة)</h2>
+    <h2><span class="section-num">01</span> Introduction & Setup (مقدمة وإعداد البيئة)</h2>
     <div class="explanation">
         <p>لغة الجافا <strong>Java</strong> هي لغة برمجة قوية تعتمد على كائنية التوجه <span
                 class="eng-term">Object-Oriented Programming (OOP)</span>. صُممت لتكون مستقلة عن نظام التشغيل، أي أنك
@@ -40,7 +40,7 @@
                 <div class="mac-btn mac-close"></div>
                 <div class="mac-btn mac-min"></div>
                 <div class="mac-btn mac-max"></div>
-            </div><button class="copy-btn">📋 Copy</button>
+            </div><button class="copy-btn" type="button">Copy</button>
         </div>
         <pre><code><span class="keyword">public class</span> Main {
     <span class="keyword">public static void</span> main(String[] args) {
@@ -49,12 +49,12 @@
 }</code></pre>
         <div class="code-output">Hello, World!</div>
     </div>
-    <div class="quick-question"><strong>💡 نقطة هامة:</strong> دالة <span class="eng-term">main</span> هي نقطة البداية
+    <div class="quick-question"><strong>نقطة هامة:</strong> دالة <span class="eng-term">main</span> هي نقطة البداية
         <span class="eng-term">Entry Point</span> لأي برنامج جافا. يجب أن تكون <code>public static void</code> وتقبل
         <code>String[] args</code>.
     </div>
     <div class="quiz-container">
-        <h4>🧠 اختبر نفسك:</h4>
+        <h4>اختبر نفسك:</h4>
         <p>ما هو المكون المسؤول عن تشغيل الـ Bytecode؟</p>
         <button class="quiz-option" data-correct="false">JDK</button>
         <button class="quiz-option" data-correct="false">JRE</button>
@@ -65,7 +65,7 @@
 
 <!-- 2. Variables -->
 <section id="variables" class="section">
-    <h2><span>2️⃣</span> Variables & Data Types (المتغيرات والبيانات)</h2>
+    <h2><span class="section-num">02</span> Variables & Data Types (المتغيرات والبيانات)</h2>
     <div class="explanation">
         <p>الـ <span class="eng-term">Variables</span> هي صناديق في الذاكرة نُخزن فيها البيانات. كل صندوق يجب أن نحدد له
             "نوع" <span class="eng-term">Data Type</span>.</p>
@@ -129,7 +129,7 @@
                 <div class="mac-btn mac-close"></div>
                 <div class="mac-btn mac-min"></div>
                 <div class="mac-btn mac-max"></div>
-            </div><button class="copy-btn">📋 Copy</button>
+            </div><button class="copy-btn" type="button">Copy</button>
         </div>
         <pre><code><span class="keyword">int</span> age = 25;
 <span class="keyword">double</span> salary = 7500.50;
@@ -138,11 +138,11 @@
 <span class="keyword">long</span> population = 8000000000L;
 String name = <span class="string">"Ahmed"</span>; <span class="comment">// Reference Type</span></code></pre>
     </div>
-    <div class="common-mistake"><strong>❌ خطأ شائع:</strong> استخدام <code>float x = 3.14;</code> بدون الحرف
+    <div class="common-mistake"><strong>خطأ شائع:</strong> استخدام <code>float x = 3.14;</code> بدون الحرف
         <code>f</code>. الصحيح: <code>float x = 3.14f;</code> لأن الأرقام العشرية تُعامل كـ double افتراضياً.
     </div>
     <div class="quiz-container">
-        <h4>🧠 اختبر نفسك:</h4>
+        <h4>اختبر نفسك:</h4>
         <p>أي نوع بيانات يستخدم لتخزين حرف واحد؟</p>
         <button class="quiz-option" data-correct="false">String</button>
         <button class="quiz-option" data-correct="true">char</button>
@@ -153,7 +153,7 @@ String name = <span class="string">"Ahmed"</span>; <span class="comment">// Refe
 
 <!-- 3. Operators -->
 <section id="operators" class="section">
-    <h2><span>3️⃣</span> Operators (المعاملات)</h2>
+    <h2><span class="section-num">03</span> Operators (المعاملات)</h2>
     <div class="explanation">
         <p>الـ <span class="eng-term">Operators</span> هي الرموز المستخدمة لإجراء العمليات الحسابية والمنطقية.</p>
     </div>
@@ -198,13 +198,13 @@ String name = <span class="string">"Ahmed"</span>; <span class="comment">// Refe
             </tr>
         </tbody>
     </table>
-    <div class="exam-tip"><strong>⚠️ تنبيه للامتحان:</strong> الفرق بين <code>++i</code> (Pre-increment: يزيد ثم يستخدم
+    <div class="exam-tip"><strong>تنبيه للامتحان:</strong> الفرق بين <code>++i</code> (Pre-increment: يزيد ثم يستخدم
         القيمة) و <code>i++</code> (Post-increment: يستخدم القيمة ثم يزيد). هذا سؤال كلاسيكي!</div>
 </section>
 
 <!-- 4. Conditionals -->
 <section id="conditionals" class="section">
-    <h2><span>4️⃣</span> Control Flow: Conditionals (الشرطية)</h2>
+    <h2><span class="section-num">04</span> Control Flow: Conditionals (الشرطية)</h2>
     <div class="explanation">
         <p>الـ <span class="eng-term">Conditionals</span> تستخدم لجعل البرنامج يتخذ قرارات بناءً على شروط معينة.</p>
     </div>
@@ -215,7 +215,7 @@ String name = <span class="string">"Ahmed"</span>; <span class="comment">// Refe
                 <div class="mac-btn mac-close"></div>
                 <div class="mac-btn mac-min"></div>
                 <div class="mac-btn mac-max"></div>
-            </div><button class="copy-btn">📋 Copy</button>
+            </div><button class="copy-btn" type="button">Copy</button>
         </div>
         <pre><code><span class="keyword">int</span> score = 85;
 
@@ -237,7 +237,7 @@ String name = <span class="string">"Ahmed"</span>; <span class="comment">// Refe
                 <div class="mac-btn mac-close"></div>
                 <div class="mac-btn mac-min"></div>
                 <div class="mac-btn mac-max"></div>
-            </div><button class="copy-btn">📋 Copy</button>
+            </div><button class="copy-btn" type="button">Copy</button>
         </div>
         <pre><code>String day = <span class="string">"Monday"</span>;
 
@@ -249,7 +249,7 @@ String name = <span class="string">"Ahmed"</span>; <span class="comment">// Refe
         <div class="code-output">بداية الأسبوع</div>
     </div>
     <div class="quiz-container">
-        <h4>🧠 اختبر نفسك:</h4>
+        <h4>اختبر نفسك:</h4>
         <p>ماذا يحدث لو نسيت كتابة <code>break</code> في الـ switch؟</p>
         <button class="quiz-option" data-correct="false">خطأ في الترجمة (Compile Error)</button>
         <button class="quiz-option" data-correct="true">يتم تنفيذ جميع الـ cases التالية (Fall-through)</button>
@@ -260,7 +260,7 @@ String name = <span class="string">"Ahmed"</span>; <span class="comment">// Refe
 
 <!-- 5. Loops -->
 <section id="loops" class="section">
-    <h2><span>5️⃣</span> Control Flow: Loops (التكرار)</h2>
+    <h2><span class="section-num">05</span> Control Flow: Loops (التكرار)</h2>
     <div class="explanation">
         <p>الـ <span class="eng-term">Loops</span> تقوم بتكرار كود معين طالما أن الشرط <code>true</code>.</p>
     </div>
@@ -297,7 +297,7 @@ String name = <span class="string">"Ahmed"</span>; <span class="comment">// Refe
                 <div class="mac-btn mac-close"></div>
                 <div class="mac-btn mac-min"></div>
                 <div class="mac-btn mac-max"></div>
-            </div><button class="copy-btn">📋 Copy</button>
+            </div><button class="copy-btn" type="button">Copy</button>
         </div>
         <pre><code><span class="comment">// For Loop</span>
 <span class="keyword">for</span> (<span class="keyword">int</span> i = 1; i <= 5; i++) {
@@ -318,13 +318,13 @@ String[] fruits = {<span class="string">"Apple"</span>, <span class="string">"Ba
 }</code></pre>
         <div class="code-output">1 2 3 4 5</div>
     </div>
-    <div class="exam-tip"><strong>⚠️ تنبيه:</strong> <code>break</code> يوقف الحلقة فوراً. <code>continue</code> يتخطى
+    <div class="exam-tip"><strong>تنبيه:</strong> <code>break</code> يوقف الحلقة فوراً. <code>continue</code> يتخطى
         التكرار الحالي وينتقل للتالي.</div>
 </section>
 
 <!-- 6. Methods -->
 <section id="methods" class="section">
-    <h2><span>6️⃣</span> Methods (الدوال)</h2>
+    <h2><span class="section-num">06</span> Methods (الدوال)</h2>
     <div class="explanation">
         <p>الـ <span class="eng-term">Methods</span> هي أجزاء منفصلة من الكود تقوم بمهمة محددة. نكتبها مرة ونستدعيها
             وقتما نشاء لتجنب التكرار <span class="eng-term">DRY - Don't Repeat Yourself</span>.</p>
@@ -336,7 +336,7 @@ String[] fruits = {<span class="string">"Apple"</span>, <span class="string">"Ba
                 <div class="mac-btn mac-close"></div>
                 <div class="mac-btn mac-min"></div>
                 <div class="mac-btn mac-max"></div>
-            </div><button class="copy-btn">📋 Copy</button>
+            </div><button class="copy-btn" type="button">Copy</button>
         </div>
         <pre><code><span class="comment">// accessModifier returnType methodName(parameters)</span>
 <span class="keyword">public static int</span> add(<span class="keyword">int</span> a, <span class="keyword">int</span> b) {
@@ -356,7 +356,7 @@ String[] fruits = {<span class="string">"Apple"</span>, <span class="string">"Ba
                 <div class="mac-btn mac-close"></div>
                 <div class="mac-btn mac-min"></div>
                 <div class="mac-btn mac-max"></div>
-            </div><button class="copy-btn">📋 Copy</button>
+            </div><button class="copy-btn" type="button">Copy</button>
         </div>
         <pre><code><span class="keyword">public int</span> add(<span class="keyword">int</span> a, <span class="keyword">int</span> b) { <span class="keyword">return</span> a + b; }
 <span class="keyword">public double</span> add(<span class="keyword">double</span> a, <span class="keyword">double</span> b) { <span class="keyword">return</span> a + b; }
@@ -366,7 +366,7 @@ String[] fruits = {<span class="string">"Apple"</span>, <span class="string">"Ba
 
 <!-- 7. Arrays -->
 <section id="arrays" class="section">
-    <h2><span>7️⃣</span> Arrays (المصفوفات)</h2>
+    <h2><span class="section-num">07</span> Arrays (المصفوفات)</h2>
     <div class="explanation">
         <p>الـ <span class="eng-term">Array</span> هي حاوية تخزن عدة قيم من <strong>نفس النوع</strong>. حجمها ثابت ولا
             يمكن تغييره بعد الإنشاء.</p>
@@ -377,7 +377,7 @@ String[] fruits = {<span class="string">"Apple"</span>, <span class="string">"Ba
                 <div class="mac-btn mac-close"></div>
                 <div class="mac-btn mac-min"></div>
                 <div class="mac-btn mac-max"></div>
-            </div><button class="copy-btn">📋 Copy</button>
+            </div><button class="copy-btn" type="button">Copy</button>
         </div>
         <pre><code><span class="comment">// طريقة 1: إنشاء وإعطاء القيم مباشرة</span>
 String[] names = {<span class="string">"Ali"</span>, <span class="string">"Sara"</span>, <span class="string">"Omar"</span>};
@@ -393,14 +393,14 @@ scores[1] = 87;
 <span class="keyword">int</span>[][] matrix = {{1, 2}, {3, 4}, {5, 6}};</code></pre>
         <div class="code-output">Ali<br>3</div>
     </div>
-    <div class="common-mistake"><strong>❌ خطأ شائع:</strong> <span
+    <div class="common-mistake"><strong>خطأ شائع:</strong> <span
             class="eng-term">ArrayIndexOutOfBoundsException</span> — يحدث عند الوصول لـ index خارج حدود المصفوفة. تذكر:
         أول index هو <code>0</code> وآخره هو <code>length - 1</code>.</div>
 </section>
 
 <!-- 8. Strings -->
 <section id="strings" class="section">
-    <h2><span>8️⃣</span> Strings (النصوص)</h2>
+    <h2><span class="section-num">08</span> Strings (النصوص)</h2>
     <div class="explanation">
         <p>الـ <span class="eng-term">String</span> هو كائن <span class="eng-term">Object</span>. ميزته الأهم أنه
             <strong>غير قابل للتعديل</strong> <span class="eng-term">Immutable</span>. أي عملية تعديل تُنشئ نسخة جديدة.
@@ -448,11 +448,11 @@ scores[1] = 87;
             </tr>
         </tbody>
     </table>
-    <div class="exam-tip"><strong>⚠️ تنبيه للامتحان:</strong> لمقارنة النصوص استخدم <code>equals()</code> دائماً وليس
+    <div class="exam-tip"><strong>تنبيه للامتحان:</strong> لمقارنة النصوص استخدم <code>equals()</code> دائماً وليس
         <code>==</code>. لأن <code>==</code> يقارن العناوين في الذاكرة وليس المحتوى!
     </div>
     <div class="quiz-container">
-        <h4>🧠 اختبر نفسك:</h4>
+        <h4>اختبر نفسك:</h4>
         <p>ما معنى أن الـ String هو Immutable؟</p>
         <button class="quiz-option" data-correct="false">لا يمكن إنشاء String جديد</button>
         <button class="quiz-option" data-correct="true">لا يمكن تعديل النص الأصلي بعد إنشائه</button>
@@ -463,7 +463,7 @@ scores[1] = 87;
 
 <!-- 9. OOP Basics -->
 <section id="oop-basics" class="section">
-    <h2><span>9️⃣</span> OOP: Basics & Classes (أساسيات الـ OOP)</h2>
+    <h2><span class="section-num">09</span> OOP: Basics & Classes (أساسيات الـ OOP)</h2>
     <div class="explanation">
         <p>البرمجة كائنية التوجه <span class="eng-term">OOP</span> تعتمد على مفهومين: <strong>Class</strong>
             (المخطط/القالب) و <strong>Object</strong> (النسخة الفعلية من القالب).</p>
@@ -480,7 +480,7 @@ scores[1] = 87;
                 <div class="mac-btn mac-close"></div>
                 <div class="mac-btn mac-min"></div>
                 <div class="mac-btn mac-max"></div>
-            </div><button class="copy-btn">📋 Copy</button>
+            </div><button class="copy-btn" type="button">Copy</button>
         </div>
         <pre><code><span class="keyword">public class</span> Car {
     String color;
@@ -502,6 +502,6 @@ Car myCar = <span class="keyword">new</span> Car(<span class="string">"Red"</spa
 myCar.drive();</code></pre>
         <div class="code-output">Red car driving at 120 km/h</div>
     </div>
-    <div class="quick-question"><strong>💡 ملحوظة:</strong> الكلمة <code>this</code> تشير إلى الكائن الحالي. تُستخدم
+    <div class="quick-question"><strong>ملحوظة:</strong> الكلمة <code>this</code> تشير إلى الكائن الحالي. تُستخدم
         للتفريق بين متغيرات الكلاس ومعاملات الدالة عندما يكون لهما نفس الاسم.</div>
 </section>

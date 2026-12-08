@@ -1450,3 +1450,55 @@ footer .footer-links a:hover {
         display: none;
     }
 }
+/* ===== SECTION NUMBER BADGE ===== */
+/* Replaces the decorative emoji that used to sit in every section heading. */
+.section h2 .section-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    height: 44px;
+    padding: 0 10px;
+    border-radius: 14px;
+    background: var(--sidebar-active-bg);
+    border: 1px solid var(--border-glass);
+    color: var(--primary-light);
+    font-family: 'Fira Code', monospace;
+    font-size: 0.5em;
+    font-weight: 500;
+    letter-spacing: 1px;
+    box-shadow: var(--glow);
+    flex: 0 0 auto;
+}
+
+/* ===== INLINE ICONS ===== */
+.search-icon,
+.back-to-top,
+.mobile-menu-btn {
+    align-items: center;
+    justify-content: center;
+}
+
+.search-icon svg,
+.back-to-top svg,
+.mobile-menu-btn svg {
+    display: block;
+    pointer-events: none;
+}
+
+@media (max-width: 992px) {
+    /* The fixed menu button sits over the card on small screens. */
+    header {
+        padding-top: 72px;
+    }
+}
+
+@media (max-width: 576px) {
+    .section h2 .section-num {
+        min-width: 34px;
+        height: 34px;
+        border-radius: 10px;
+        font-size: 0.42em;
+        letter-spacing: 0.5px;
+    }
+}
