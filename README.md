@@ -1,6 +1,6 @@
 <div align="center">
 
-# المرجع الشامل لجافا — Java Comprehensive Guide
+# المرجع الشامل لجافا · Java Comprehensive Guide
 
 **موقع مرجعي عربي بيشرح جافا من الصفر لحد المفاهيم المتقدمة، بأمثلة كود وجداول مقارنة ومصطلحات إنجليزي جانب كل مفهوم.**
 
@@ -75,6 +75,6 @@ node build.js
 
 ## الترخيص
 
-MIT — راجع [LICENSE](LICENSE).
+MIT، راجع [LICENSE](LICENSE).
 
 المؤلف: Youssef Hassan.
